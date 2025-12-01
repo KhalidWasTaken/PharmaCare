@@ -1,17 +1,24 @@
-<%-- 
-    Document   : forgot-password
-    Created on : Nov 28, 2025, 11:03:09 PM
-    Author     : khaled
---%>
-
 <%@page contentType="text/html" pageEncoding="UTF-8"%>
 <!DOCTYPE html>
 <html>
-    <head>
-        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>JSP Page</title>
-    </head>
-    <body>
-        <h1>Hello World!</h1>
-    </body>
+<head>
+    <title>Forgot Password | PharmaCare</title>
+    <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<section class="auth-container">
+    <h2>Password Reset</h2>
+    <p>Enter your email to receive reset instructions</p>
+    <form action="ForgotPasswordServlet" method="post">
+        <input type="email" name="email" placeholder="Email" required />
+        <button type="submit" class="btn">Send Reset Link</button>
+    </form>
+
+    <div class="auth-links">
+        <a href="login.jsp">Back to Login</a>
+    </div>
+</section>
+
+</body>
 </html>

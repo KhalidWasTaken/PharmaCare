@@ -1,17 +1,9 @@
-<%-- 
-    Document   : checkout
-    Created on : Nov 28, 2025, 11:01:49 PM
-    Author     : khaled
---%>
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<h2 style="text-align:center;margin-top:30px;">Categories</h2>
 
-<%@page contentType="text/html" pageEncoding="UTF-8"%>
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>JSP Page</title>
-    </head>
-    <body>
-        <h1>Hello World!</h1>
-    </body>
-</html>
+<div class="grid" style="padding:40px;">
+    <div class="card">Pain Relief</div>
+    <div class="card">Antibiotics</div>
+    <div class="card">Vitamins</div>
+    <div class="card">Cold & Flu</div>
+</div>

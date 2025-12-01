@@ -1,17 +1,13 @@
-<%-- 
-    Document   : cart
-    Created on : Nov 28, 2025, 11:01:31 PM
-    Author     : khaled
---%>
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
 
-<%@page contentType="text/html" pageEncoding="UTF-8"%>
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>JSP Page</title>
-    </head>
-    <body>
-        <h1>Hello World!</h1>
-    </body>
-</html>
+<div class="card" style="width:80%;margin:50px auto;">
+    <h2>Shopping Cart</h2>
+
+    <table width="100%">
+        <tr><th>Product</th><th>Qty</th><th>Price</th></tr>
+        <tr><td>Paracetamol</td><td>2</td><td>$11.98</td></tr>
+    </table>
+
+    <h3 style="text-align:right;">Total: $11.98</h3>
+    <a href="checkout.jsp" class="btn-primary">Proceed to Checkout</a>
+</div>
